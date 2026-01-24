@@ -177,7 +177,7 @@ const ProjectsSection = () => {
   "Render"
 ],
   "demoUrl": "https://deliveryy.onrender.com/",
-  "codeUrl": "https://github.com/duttabikram/deliverywebsite"
+  "codeUrl": "https://github.com/duttabikram/DeliveryWebsite"
 }
 
   ];
