@@ -132,8 +132,7 @@ const ProjectsSection = () => {
   "tech": ["Python", "Streamlit", "LangChain", "LangChain-Groq", "WikipediaAPIWrapper", "LLMMathChain"],
   "demoUrl": "https://maths-gpt-x63brngoae4j7dzcatnty8.streamlit.app/",
   "codeUrl": "https://github.com/duttabikram/Maths-GPT"
-}
-,
+},
   {
   "title": "RAG Q&A PDF Chat Web App",
   "description": "A Streamlit web application that allows users to upload PDFs and interact with their content via a conversational RAG system, maintaining chat history across sessions.",
@@ -158,6 +157,27 @@ const ProjectsSection = () => {
   ],
   "demoUrl": "https://videofrontend-xcq4.onrender.com/",
   "codeUrl": "https://github.com/duttabikram/videobackend"
+},
+     {
+  "title": "Food Delivery Application",
+  "description": "A full-stack food delivery platform with role-based authentication, enabling customers placing orders, restaurants managing menus and orders, and delivery partners update live delivery locations in real time.",
+  "tech": [
+  "React",
+  "JavaScript",
+  "CSS",
+  "Node.js",
+  "Express.js",
+  "MongoDB Atlas",
+  "JWT Authentication",
+  "Socket.IO",
+  "Redis (Upstash)",
+  "Razorpay",
+  "REST APIs",
+  "Docker",
+  "Render"
+],
+  "demoUrl": "https://deliveryy.onrender.com/",
+  "codeUrl": "https://github.com/duttabikram/deliverywebsite"
 }
 
   ];
