@@ -178,8 +178,23 @@ const ProjectsSection = () => {
 ],
   "demoUrl": "https://deliveryy.onrender.com/",
   "codeUrl": "https://github.com/duttabikram/DeliveryWebsite"
+},
+    {
+  title: "Handwritten Digit Prediction",
+  description:
+    "Developed a CNN-based deep learning model using TensorFlow/Keras to recognize handwritten digits (0–9) trained on the MNIST dataset. Integrated an interactive Streamlit drawing canvas that provides real-time digit predictions with confidence scores.",
+  tech: [
+    "Python",
+    "TensorFlow",
+    "Keras",
+    "CNN",
+    "MNIST",
+    "Streamlit",
+    "NumPy"
+  ],
+  demoUrl: "https://handwritten-digit-prediction-malqhmjr4toqejxtpcfudu.streamlit.app/",
+  codeUrl: "https://github.com/duttabikram/Handwritten-Digit-Prediction"
 }
-
   ];
 
   return (
