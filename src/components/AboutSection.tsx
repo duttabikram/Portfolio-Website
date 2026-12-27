@@ -237,23 +237,73 @@ const AboutSection = () => {
           </div>
 
           {/* Certificates */}
-          <div className="space-y-6">
-            <h3 className="text-2xl font-semibold text-foreground text-center">Certificates</h3>
-            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
-              <div className="glass-card p-4 rounded-xl">
-                <h4 className="font-semibold text-primary">Alpha (DSA with Java)</h4>
-                <p className="text-sm text-muted-foreground">Apna College</p>
-              </div>
-              <div className="glass-card p-4 rounded-xl">
-                <h4 className="font-semibold text-accent">The Complete 2024 Web Development Bootcamp</h4>
-                <p className="text-sm text-muted-foreground">Udemy</p>
-              </div>
-              <div className="glass-card p-4 rounded-xl">
-                <h4 className="font-semibold text-secondary"> Introduction to Generative AI</h4>
-                <p className="text-sm text-muted-foreground">Intel</p>
-              </div>
-            </div>
-          </div>
+<div className="space-y-6">
+  <h3 className="text-2xl font-semibold text-foreground text-center">
+    Licenses & Certifications
+  </h3>
+
+  <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+
+    <div className="glass-card p-4 rounded-xl">
+      <h4 className="font-semibold text-primary">
+        Master RAG: Ultimate Retrieval-Augmented Generation Course
+      </h4>
+      <p className="text-sm text-muted-foreground">Udemy · August 2026</p>
+    </div>
+
+    <div className="glass-card p-4 rounded-xl">
+      <h4 className="font-semibold text-accent">
+        Software Programmer – Python
+      </h4>
+      <p className="text-sm text-muted-foreground">NASSCOM · March 2026</p>
+    </div>
+
+    <div className="glass-card p-4 rounded-xl">
+      <h4 className="font-semibold text-secondary">
+        Complete Data Science, Machine Learning, DL, NLP Bootcamp
+      </h4>
+      <p className="text-sm text-muted-foreground">Udemy · November 2025</p>
+    </div>
+
+    <div className="glass-card p-4 rounded-xl">
+      <h4 className="font-semibold text-primary">
+        Web Development Training Program
+      </h4>
+      <p className="text-sm text-muted-foreground">VaultofCodes · August 2025</p>
+    </div>
+
+    <div className="glass-card p-4 rounded-xl">
+      <h4 className="font-semibold text-accent">
+        AI Progression – AI for Future Workforce
+      </h4>
+      <p className="text-sm text-muted-foreground">
+        Intel Digital Readiness · July 2025
+      </p>
+    </div>
+
+    <div className="glass-card p-4 rounded-xl">
+      <h4 className="font-semibold text-secondary">
+        The Complete Full-Stack Web Development Bootcamp
+      </h4>
+      <p className="text-sm text-muted-foreground">Udemy · June 2025</p>
+    </div>
+
+    <div className="glass-card p-4 rounded-xl">
+      <h4 className="font-semibold text-primary">
+        Alpha (DSA with Java)
+      </h4>
+      <p className="text-sm text-muted-foreground">Apna College · January 2024</p>
+    </div>
+
+    <div className="glass-card p-4 rounded-xl">
+      <h4 className="font-semibold text-accent">
+        Google Cloud Computing Fundamentals & Generative AI Arcade Game Level 3
+      </h4>
+      <p className="text-sm text-muted-foreground">GDSC · November 2023</p>
+    </div>
+
+  </div>
+</div>
 
           {/* Additional Skills */}
           <div className="space-y-6">
