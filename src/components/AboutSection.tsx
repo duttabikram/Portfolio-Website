@@ -225,7 +225,7 @@ const AboutSection = () => {
                 </div>
                 <div className="text-right">
                   <p className="text-sm font-medium text-foreground">2022-2026</p>
-                  <p className="text-sm text-secondary">CGPA: 8.61 (1st Year), 8.54 (2nd Year) 8.61 (3rd Year)</p>
+                  <p className="text-sm text-secondary">CGPA: 8.52</p>
                 </div>
               </div>
               <div className="pt-2">
@@ -297,7 +297,7 @@ const AboutSection = () => {
 
     <div className="glass-card p-4 rounded-xl">
       <h4 className="font-semibold text-accent">
-        Google Cloud Computing Fundamentals & Generative AI Arcade Game Level 3
+        Google Cloud Computing Fundamentals & Generative AI
       </h4>
       <p className="text-sm text-muted-foreground">GDSC · November 2023</p>
     </div>
@@ -328,8 +328,8 @@ const AboutSection = () => {
           <div className="grid grid-cols-3 gap-6 pt-8 max-w-lg mx-auto">
             {[
               { number: '8.5+', label: 'CGPA' },
-              { number: '2+', label: 'Certificates' },
-              { number: '5+', label: 'Major Projects' }
+              { number: '5+', label: 'Certificates' },
+              { number: '8+', label: 'Major Projects' }
             ].map((stat, index) => (
               <div key={stat.label} className="text-center space-y-2">
                 <div className="text-3xl font-bold gradient-text">{stat.number}</div>
